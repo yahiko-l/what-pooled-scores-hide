@@ -8,6 +8,9 @@ the displacement-matched contrast, and the three WWW 2027 amendments. Rerunning 
 public models and datasets listed below. The interface factorial is included as its collected
 results only, without its runner or per-evaluation values.
 
+`revised-draft.pdf` in this directory is the revised draft of the paper described in the
+authors' replies to the reviewers. It is not needed to run the code.
+
 ## Contents
 
 ### `code/`
